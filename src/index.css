@@ -1,0 +1,66 @@
+@import "/styles.css";
+
+/* Fix Contact page grid layout - prevent 12 column grid from applying */
+.contact-form-section .grid.lg\:grid-cols-12 {
+  grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+}
+
+@media (min-width: 1024px) {
+  .contact-form-section .grid.lg\:grid-cols-12 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Custom Scrollbar & Selection */
+::selection {
+  background: rgba(59, 130, 246, 0.2);
+  color: #0a0a0a;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f8f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Smooth motion engine reveals */
+.motion-reveal {
+  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.motion-wipe {
+  transition: clip-path 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.motion-scale {
+  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Animated gradient overlay */
+@keyframes gradient-flow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.6;
+    transform: translateY(-10px);
+  }
+}
+
+.animate-gradient {
+  animation: gradient-flow 3s ease-in-out infinite;
+}

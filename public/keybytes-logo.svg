@@ -1,0 +1,22 @@
+<svg width="420" height="120" viewBox="0 0 420 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KeyBytes — powered by Avant Labs">
+  <!-- Circle mark (left) -->
+  <g transform="translate(40,60)">
+    <circle cx="-48" cy="-28" r="18" fill="#cfe6f8" />
+    <circle cx="-24" cy="-48" r="20" fill="#1563b9" />
+    <circle cx="8" cy="-36" r="20" fill="#0f7b5f" />
+
+    <circle cx="-56" cy="8" r="24" fill="#1563b9" />
+    <circle cx="8" cy="8" r="24" fill="none" stroke="#0f7b5f" stroke-width="6" />
+
+    <circle cx="-40" cy="44" r="18" fill="#d9e9fb" />
+    <circle cx="-8" cy="52" r="18" fill="#d9e9fb" />
+    <circle cx="28" cy="36" r="18" fill="#0f7b5f" />
+  </g>
+
+  <!-- Text block (right) -->
+  <g transform="translate(140,48)">
+    <text x="0" y="12" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#0b0b0b">KeyBytes</text>
+    <text x="0" y="40" font-family="Inter, Arial, sans-serif" font-size="14" fill="#6b7280">powered by Avant Labs</text>
+  </g>
+
+</svg>
